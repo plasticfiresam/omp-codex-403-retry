@@ -1,0 +1,20 @@
+{
+  "name": "omp-codex-403-retry",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "omp": {
+    "extensions": ["./index.ts"]
+  },
+  "scripts": {
+    "test": "node --test test/codex.test.js",
+    "typecheck": "tsc --strict --noEmit --skipLibCheck --module preserve --target esnext --types node index.ts test/scenarios.ts"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-ai": "19.8.6",
+    "@oh-my-pi/pi-catalog": "19.8.6",
+    "@oh-my-pi/pi-coding-agent": "19.8.6",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
